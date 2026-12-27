@@ -1,0 +1,9 @@
+# The saved estimator records scikit-learn 1.6.1. Use Python 3.11.
+# Other pins define the deployment environment, not the original Colab environment.
+streamlit==1.45.1
+scikit-learn==1.6.1
+pandas==2.2.3
+numpy==2.0.2
+scipy==1.13.1
+joblib==1.4.2
+altair==5.5.0

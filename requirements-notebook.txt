@@ -1,0 +1,7 @@
+-r requirements.txt
+imbalanced-learn==0.13.0
+shap==0.47.2
+matplotlib==3.10.1
+jupyterlab==4.4.2
+fsspec==2025.3.2
+huggingface-hub==0.31.2
