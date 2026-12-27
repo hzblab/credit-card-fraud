@@ -31,6 +31,11 @@ dist/
 Thumbs.db
 *.log
 
+# Private owner instructions and preparation notes
+/local-notes/
+/docs/DEPLOYMENT.md
+/docs/REVIEW.md
+
 # Keep raw/user uploads and generated predictions out of Git.
 *.csv
 !data/demo_transactions.csv

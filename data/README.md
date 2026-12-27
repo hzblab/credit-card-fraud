@@ -1,7 +1,7 @@
-# Demonstration data
+# Demo data
 
-`demo_transactions.csv` is entirely synthetic, generated locally using Python's `random.Random(42)`. For each of 20 rows, `Time = row_index * 3600`, each of `V1`–`V28` is drawn independently from `gauss(0, 1.5)` and rounded to six decimals, and `Amount` is drawn from `uniform(0, 500)` and rounded to two decimals. Draws are made in that order for each row. No dataset records or model predictions were used to choose these values.
+`demo_transactions.csv` has 20 synthetic rows. No real transactions or personal details are included.
 
-The columns match the saved model's input schema. No names, card numbers, account identifiers or real transactions are present. `Class` is deliberately omitted because there is no ground truth. These rows are shareable interface fixtures and do not represent the real dataset's joint distribution, PCA transformation, fraud prevalence or evaluation performance.
+Generated with Python's `random.Random(42)`: `Time` advances by 3,600 seconds per row, `V1`–`V28` use `gauss(0, 1.5)`, and `Amount` uses `uniform(0, 500)`. Features are rounded to six decimals and amounts to two.
 
-Do not use this CSV to train a model or report accuracy. To reproduce notebook results, obtain the original dataset separately under its applicable terms. Raw datasets, user uploads and generated results are ignored by Git.
+There are no `Class` labels because there is no ground truth. Use this file to try the dashboard, not train a model or report accuracy. Real datasets, uploads and prediction exports are excluded from Git.
