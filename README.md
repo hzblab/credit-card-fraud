@@ -1,5 +1,7 @@
 # Credit Card Fraud Detection
 
+[Live app](https://credit-card-fraud-3za2ycgnvmv9cgwdxh2g5q.streamlit.app/)
+
 A fraud detection project built with Python, scikit-learn and Streamlit. It compares models on imbalanced data and flags possible fraud through a CSV dashboard.
 
 ## Data
@@ -67,8 +69,8 @@ Run the 12 application checks:
 
 Tests cover model loading, predictions, metrics and CSV validation. Only load trusted model files.
 
-## Deploy
+## Deployment
 
-On Streamlit Community Cloud, select `hzblab/credit-card-fraud`, branch `main`, file `app.py` and Python **3.11**. No secrets or training job needed.
+Hosted on Streamlit Community Cloud. To redeploy, use branch `main`, file `app.py` and Python **3.11**. No secrets or training job needed.
 
 Portfolio demo only. Flags need review; scores are not verified as calibrated fraud probabilities.
