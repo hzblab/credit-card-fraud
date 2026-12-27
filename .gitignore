@@ -1,0 +1,44 @@
+# Python environments and generated files
+.venv*/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+.uv-cache/
+.python/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Local configuration, credentials and editor files
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+.aws/
+.codex/
+.agents/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+
+# Keep raw/user uploads and generated predictions out of Git.
+*.csv
+!data/demo_transactions.csv
+data/raw/
+data/private/
+fraud_predictions*
+
+# Retain only the reviewed deployment artifact.
+*.pkl
+*.joblib
+!fraud_detector.pkl
