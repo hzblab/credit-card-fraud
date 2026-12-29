@@ -1,0 +1,34 @@
+
+name: Keep Streamlit Alive
+
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+
+jobs:
+  keep-alive:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+
+      - name: Install browser
+        run: |
+          pip install playwright
+          playwright install --with-deps chromium
+
+      - name: Visit Streamlit app
+        run: |
+          python - <<'PY'
+          from playwright.sync_api import sync_playwright
+
+          with sync_playwright() as p:
+              browser = p.chromium.launch(headless=True)
+              page = browser.new_page()
+              page.goto("https://credit-card-fraud-3za2ycgnvmv9cgwdxh2g5q.streamlit.app/#credit-card-fraud-detection")
+              page.wait_for_timeout(30000)
+              browser.close()
+          PY
